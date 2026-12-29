@@ -1,0 +1,39 @@
+{
+  "name": "ai-pharma",
+  "version": "5.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "node scripts/dev.mjs start",
+    "dev:web": "node scripts/dev.mjs web",
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "api": "node backend/src/index.ts",
+    "api:test": "node --test backend/tests/api.test.ts",
+    "typecheck": "tsc --noEmit && tsc -p backend/tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~4.0.1",
+    "@expo/vector-icons": "^14.0.2",
+    "@react-native-async-storage/async-storage": "1.23.1",
+    "@zxing/browser": "^0.2.1",
+    "@zxing/library": "^0.23.0",
+    "expo": "~52.0.37",
+    "expo-asset": "~11.0.5",
+    "expo-camera": "~16.0.17",
+    "expo-image-picker": "~16.0.6",
+    "expo-location": "~18.0.10",
+    "expo-status-bar": "~2.0.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native": "0.76.7",
+    "react-native-web": "~0.19.13"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@types/react": "~18.3.12",
+    "typescript": "^5.3.3"
+  },
+  "private": true
+}

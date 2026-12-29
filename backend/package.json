@@ -1,0 +1,6 @@
+{
+  "name": "ai-pharma-backend",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module"
+}
